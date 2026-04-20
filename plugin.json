@@ -1,0 +1,26 @@
+{
+  "id": "com.fikriwardana.aichat",
+  "name": "chatK — AI Chat",
+  "version": "1.0.0",
+  "main": "main.js",
+  "minVersionCode": 954,
+  "license": "MIT",
+  "author": {
+    "name": "Fikri Wardana",
+    "github": "fikriwardana"
+  },
+  "description": "AI Chat terminal-style untuk Acode. Provider: OpenRouter, NVIDIA NIM, Groq, Ollama, DeepSeek, Gemini, Custom. UI Catppuccin Mocha.",
+  "icon": "assets/icon.svg",
+  "permissions": ["network", "storage", "clipboard"],
+  "hosts": [
+    "openrouter.ai",
+    "integrate.api.nvidia.com",
+    "api.groq.com",
+    "api.deepseek.com",
+    "generativelanguage.googleapis.com",
+    "fonts.googleapis.com",
+    "unpkg.com",
+    "cdnjs.cloudflare.com",
+    "localhost"
+  ]
+}
